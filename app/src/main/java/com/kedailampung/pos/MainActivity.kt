@@ -17,7 +17,7 @@ import androidx.appcompat.app.AppCompatActivity
 class MainActivity : AppCompatActivity() {
 
     private lateinit var webView: WebView
-    private val posUrl = "https://manufacturers-forbes-serving-until.trycloudflare.com/"
+    private val posUrl = "https://sent-effectively-dividend-citation.trycloudflare.com"
 
     @SuppressLint("SetJavaScriptEnabled")
     override fun onCreate(savedInstanceState: Bundle?) {
